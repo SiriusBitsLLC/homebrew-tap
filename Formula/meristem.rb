@@ -1,25 +1,25 @@
 class Meristem < Formula
   desc "Meristem: the installable omni-harness for agent workspaces. The binary is `lane`."
   homepage "https://github.com/SiriusBitsLLC/meristem-releases"
-  version "0.1.0-beta.1"
+  version "0.1.0-beta.2"
   if OS.mac?
     if Hardware::CPU.arm?
-      url "https://github.com/SiriusBitsLLC/meristem-releases/releases/download/v0.1.0-beta.1/meristem-aarch64-apple-darwin.tar.xz"
-      sha256 "20eba09428013f8a9577c3b85ef95ee87f69d4d2b78b70e19014d2866ac64a4b"
+      url "https://github.com/SiriusBitsLLC/meristem-releases/releases/download/v0.1.0-beta.2/meristem-aarch64-apple-darwin.tar.xz"
+      sha256 "77417fd03bca7d510c4779e4f1f316f317dd2e5340ad857bbc564f774a88bfa8"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SiriusBitsLLC/meristem-releases/releases/download/v0.1.0-beta.1/meristem-x86_64-apple-darwin.tar.xz"
-      sha256 "279730d023d0325bd311a1b9785704c9f7fdfabfd0854c0c58e5c3c3b28e1036"
+      url "https://github.com/SiriusBitsLLC/meristem-releases/releases/download/v0.1.0-beta.2/meristem-x86_64-apple-darwin.tar.xz"
+      sha256 "e2251c0e5bc46256cfbd681556316ffc7bce9217ad41b4935762c57841d8a524"
     end
   end
   if OS.linux?
     if Hardware::CPU.arm?
-      url "https://github.com/SiriusBitsLLC/meristem-releases/releases/download/v0.1.0-beta.1/meristem-aarch64-unknown-linux-gnu.tar.xz"
-      sha256 "aa42b966c56424ecb404501d00f49eec114af80dbb2568f134ef367272babb10"
+      url "https://github.com/SiriusBitsLLC/meristem-releases/releases/download/v0.1.0-beta.2/meristem-aarch64-unknown-linux-gnu.tar.xz"
+      sha256 "b4bb03f67408bf338e331b5c8926ee35e42666aa8be62e36b7adc935e427f46c"
     end
     if Hardware::CPU.intel?
-      url "https://github.com/SiriusBitsLLC/meristem-releases/releases/download/v0.1.0-beta.1/meristem-x86_64-unknown-linux-gnu.tar.xz"
-      sha256 "da72abaee7641b1e3297b5f273a1a574e49c85a20cddd2817d73943e79c597fa"
+      url "https://github.com/SiriusBitsLLC/meristem-releases/releases/download/v0.1.0-beta.2/meristem-x86_64-unknown-linux-gnu.tar.xz"
+      sha256 "70bbf2700c6206e055cac3e7ca3be48154397ed5558cf83e90a9832224eab5b9"
     end
   end
   license "Apache-2.0"
